@@ -1,80 +1,80 @@
-# PuzzleField
-Puzzle game platform.
+# PuzzleField ([→English](README_en.md))
+パズルゲームのプラットフォームです。
 
-## Description
-PuzzleField is puzzle game platform.
-You can play with the following 2 puzzle games.
+## 説明
+PuzzleField は、パズルゲームのプラットフォームです。
+以下の2種類のパズルゲームをプレイできます。
 - FruitsField
 - Sokoban
 
-## Requirement
-PuzzleField will run on Windows (desktop application).
-Keyboard is necessary for play.
+## 要件
+PuzzleField は、Windows (デスクトップアプリケーション) で動作します。
+プレイするにはキーボードが必要です。
 
-## Usage
-1. Run PuzzleField.exe.
-1. In puzzle game select window:
-    1. Use the up/down/8/2 keys to select puzzle (scenario).
-    1. Use the left/right/4/6 keys to move scenario/map field.
-    1. Use the up/down/8/2 keys to select map.
-    1. Hit enter key to start game.
+## 使用方法
+1. PuzzleField.exe を実行します。
+1. パズルゲーム選択画面で以下の操作をします:
+    1. パズル(シナリオ)を ↑/↓/8/2 キーで選択します。
+    1. シナリオとマップ項目間を ←/→/4/6 キーで移動します。
+    1. マップを ↑/↓/8/2 キーで選択します。
+    1. エンターキーでゲームを開始します。
 
 ![image](./images/screenshot_Title.png)
 
 ### FruitsField
-1. Up/Down/Left/Right/8/2/4/6 keys to move player.
-   And catch all fruits in map.
-2. Space key to action arrow block.
-   The arrow block does not stop until it hits an obstacle.
-   The arrow block with obstacles will disappear ahead.
-   The opposite arrow block can not be erased.
-3. Esc key to abort game, and return to select window.
+1. プレイヤーを ↑/↓/←/→/8/2/4/6 キーで移動します。
+   マップにあるすべてのフルーツを取ってください。
+2. 矢印ブロックを Space キーで操作します。
+   矢印ブロックは障害物に衝突するまで止まりません。
+   矢印ブロックの前に障害物がある場合は消えます。
+   矢印ブロックが向き合っている場合は消えません。
+3. ゲームは Esc キーで中断し、選択画面に戻ります。
 
 ![image](./images/screenshot_FruitsField.png)
 
 ### Sokoban
-1. Up/Down/Left/Right/8/2/4/6 keys to move player or push box.
-   And move all boxes to goal.
-2. Esc key to abort game, and return to select window.
+1. ↑/↓/←/→/8/2/4/6 キーでプレイヤーを移動または箱を押します。
+   すべての箱をゴールに移動してください。
+2. ゲームは Esc キーで中断し、選択画面に戻ります。
 
 ![image](./images/screenshot_Sokoban.png)
 
-## Build
-The following environment is necessary to build.
+## ビルド
+ビルドに必要な環境は以下の通りです。
 - Visual Studio 2017
-- cocos2d-x ver3.17 for windows is download at "http://www.cocos2d-x.org/", and install.
-- Font "emoir-kaku.ttf" is "http://modi.jpn.org/font_memoir.php".
-  Font "SoukouMincho.ttf" is "https://flopdesign.com/blog/font/5228/".
-  You can use other any fonts supported cocos2d-x.
+- [cocos2d-x ver3.17 for windows](http://www.cocos2d-x.org/") をダウンロードしインストールします。
+- フォント ["emoir-kaku.ttf"](http://modi.jpn.org/font_memoir.php)
+- フォント ["SoukouMincho.ttf"](https://flopdesign.com/blog/font/5228/)
+- cocos2d-x がサポートする他のフォントを使用可能です。
 
-## Development
-### Add puzzle maps:
-1. Store json/map/slc style map file in "FruitsField/" or "Sokoban/" folder.
-   It support 3 kinds of map styles.
-    - Json style: See "fruits_field_original.json".
-    - Map style: Text style. See "sokoban_uzanka_6x6.map".
-    - Slc style: XML style. See any web pages containing maps.
-1. Add new title information in "puzzle_field.json" file.
+## 開発
+### パズルのマップを追加する:
+1. json/map/slc スタイルのマップファイルを "FruitsField/" または "Sokoban/" フォルダに配置します。
+   以下の3種類のマップスタイルをサポートします。
+    - Json スタイル: 詳細は "fruits_field_original.json" を参照してください。
+    - Map スタイル: Text スタイルです。詳細は "sokoban_uzanka_6x6.map" を参照してください。
+    - Slc スタイル: XML スタイルです。マップが掲載されているWebページから入手可能です。
+1. 新しいタイトル情報を "puzzle_field.json" ファイルに追加します。
 
-### Add puzzle:
-1. Implement new puzzle class (ex: NewPuzzleScene). Make rule, images, maps, ... etc.
-1. Add new class to PuzzleFieldSceneFactory class for create new scene.
-1. Add new puzzle class json for characters (ex: "class_NewPuzzle.json").
-1. Add new title information in "puzzle_field.json" file.
+### パズルを追加する:
+1. 新しいパズルクラスを実装します (例: NewPuzzleScene)。ルール作成、画像、マップ、などを定義してください。
+1. 新しいクラスを PuzzleFieldSceneFactory クラスに追加し、新しいシーンが生成されるようにします。
+1. キャラクター設定用のJSONファイル (例: "class_NewPuzzle.json") を作成し追加します。
+1. 新しいタイトル情報を "puzzle_field.json" ファイルに追加します。
 
-### Auto detector:
-When PuzzleField is started, it automatically detects the map in the user folder.
-1. Place the map file in the user folder ({ClassName}/user/).
-   Map style is ".json", ".xml" ".slc", or ".map".
-1. Add or change the "auto_detect" key to "true" in "puzzle_field.json" file.
-1. Run PuzzleField.exe application.
-   Automatically detect and add map files.
+### 自動検出機能:
+PuzzleField が起動したとき、ユーザフォルダにあるマップを自動的に検出します。
+1. ユーザフォルダ ({ClassName}/user/) にマップファイルを配置します。
+   マップスタイルは ".json", ".xml" ".slc", or ".map" です。
+1. "puzzle_field.json" ファイルの "auto_detect" キーを "true" に変更します。
+1. PuzzleField.exe を起動します。
+   マップファイルを自動的に検出し追加します。
 
-### Result information:
-Cleared result is saved in "C:/Users/{username}/AppData/Local/PuzzleField/UserDefault.xml".
-This is specification of cocos2d-x.
+### プレイ情報:
+プレイ情報は "C:/Users/{username}/AppData/Local/PuzzleField/UserDefault.xml" ファイルに保存されます。
+このパスは cocos2d-x の仕様によるものです。
 
-## Licence
-GNU General Public License v3.0
+## ライセンス
+PuzzleField のライセンスは GNU General Public License v3.0 です。
 
-Libraries, fonts and other licenses used in PuzzleField are follow their respective licenses.
+PuzzleField で使用しているライブラリ、フォント、その他の要素については、それぞれのライセンスが適用されます。
