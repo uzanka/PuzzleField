@@ -42,6 +42,13 @@ PuzzleField は、Windows (デスクトップアプリケーション) で動作
 
 ![image](./images/screenshot_Sokoban.png)
 
+## 画面の拡大
+4K などの高解像度ディスプレイで画面が小さい場合は、PuzzleField.exe と同じフォルダの "puzzle_field.json" で "zoom" を "2" に変更して、起動し直してください。
+```json
+"zoom": 2,
+```
+指定できる値は 1～4 です。画面に収まらない値を指定しないでください。
+
 ## ビルド
 ビルドに必要な環境は以下の通りです。
 - Visual Studio 2017

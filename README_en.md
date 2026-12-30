@@ -39,6 +39,13 @@ Keyboard is necessary for play.
 
 ![image](./images/screenshot_Sokoban.png)
 
+## Screen zoom
+If the window is too small on a high-resolution display such as 4K, set "zoom" to 2 in "puzzle_field.json" (in the same folder as PuzzleField.exe) and restart.
+```json
+"zoom": 2,
+```
+Valid values are 1 to 4. Choose a value that fits on your screen.
+
 ## Build
 The following environment is necessary to build.
 - Visual Studio 2017

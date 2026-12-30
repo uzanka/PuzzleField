@@ -101,4 +101,16 @@ bool ScenarioManager::GetAutoDetect() const {
   return doc_["auto_detect"].GetBool();
 }
 
+///////////////////////////////////////////////////////////////////////////////
+float ScenarioManager::GetZoom() const {
+  if (!doc_.HasMember("zoom") || !doc_["zoom"].IsNumber()) {
+    return 1.0f;
+  }
+  const double zoom = doc_["zoom"].GetDouble();
+  if ((zoom < 1.0) || (zoom > 4.0)) {
+    return 1.0f;
+  }
+  return static_cast<float>(zoom);
+}
+
 }  // puzzle

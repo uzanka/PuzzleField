@@ -51,7 +51,8 @@ bool AppDelegate::applicationDidFinishLaunching() {
   cocos2d::GLView* glview = director->getOpenGLView();
   if(!glview) {
 #if (CC_TARGET_PLATFORM == CC_PLATFORM_WIN32) || (CC_TARGET_PLATFORM == CC_PLATFORM_MAC) || (CC_TARGET_PLATFORM == CC_PLATFORM_LINUX)
-    glview = cocos2d::GLViewImpl::createWithRect(puzzle::kPuzzleTitle, cocos2d::Rect(0, 0, designResolutionSize.width, designResolutionSize.height));
+    glview = cocos2d::GLViewImpl::createWithRect(puzzle::kPuzzleTitle, cocos2d::Rect(0, 0, designResolutionSize.width, designResolutionSize.height),
+        puzzle::ScenarioManager::getInstance().GetZoom());
 #else
     glview = cocos2d::GLViewImpl::create(puzzle::kPuzzleTitle);
 #endif

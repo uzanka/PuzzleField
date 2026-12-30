@@ -4,6 +4,7 @@
   "width": 20,
   "height": 20,
   "auto_detect": true,
+  "zoom": 1,
   "scenarios": [
     {
       "class": "Lamp",

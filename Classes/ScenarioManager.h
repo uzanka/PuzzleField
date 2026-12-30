@@ -99,6 +99,12 @@ public:
    */
   bool GetAutoDetect() const;
 
+  /*!
+   * @brief 画面の拡大率を取得する.
+   * @return 拡大率 (1.0～4.0, 指定がないか範囲外の場合は 1.0)
+   */
+  float GetZoom() const;
+
 protected:
   /*!
    * @brief コンストラクタ
