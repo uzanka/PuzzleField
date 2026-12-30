@@ -11,6 +11,9 @@ PuzzleField は、パズルゲームのプラットフォームです。
 PuzzleField は、Windows (デスクトップアプリケーション) で動作します。
 プレイするにはキーボードが必要です。
 
+以下からVisual C++ ランタイム ライブラリをダウンロードしてインストールしてください。
+  - https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist?view=msvc-180
+
 ## 使用方法
 1. PuzzleField.exe を実行します。
 1. パズルゲーム選択画面で以下の操作をします:

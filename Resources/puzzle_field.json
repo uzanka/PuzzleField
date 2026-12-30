@@ -6,6 +6,11 @@
   "auto_detect": true,
   "scenarios": [
     {
+      "class": "Lamp",
+      "title": "Lamp - Lighthouse",
+      "filename": "Lamp/lamp.map"
+    },
+    {
       "class": "FruitsField",
       "title": "FruitsField - Original",
       "filename": "FruitsField/fruits_field_original.json"

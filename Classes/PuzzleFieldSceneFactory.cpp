@@ -2,6 +2,7 @@
 #include "PuzzleTitleScene.h"
 #include "FruitsFieldScene.h"
 #include "SokobanScene.h"
+#include "LampScene.h"
 //#include "ReversingFloorScene.h"
 //#include "AutoDetectorScene.h"
 
@@ -27,6 +28,8 @@ cocos2d::Scene* PuzzleFieldSceneFactory::Create(
     return FruitsFieldScene::createScene(title, filename, map_index);
   } else if (class_name == "Sokoban") {
     return SokobanScene::createScene(title, filename, map_index);
+  } else if (class_name == "Lamp") {
+    return LampScene::create(title, filename, map_index);
   //} else if (class_name == "ReversingFloor") {
   //  return ReversingFloorScene::createScene(title, filename, map_index);
   //} else if (class_name == "Detector") {
@@ -40,6 +43,7 @@ cocos2d::Scene* PuzzleFieldSceneFactory::Create(
 void PuzzleFieldSceneFactory::GetClasses(std::vector<std::string>& classes) {
   classes.push_back("FruitsField");
   classes.push_back("Sokoban");
+  classes.push_back("Lamp");
   //classes.push_back("ReversingFloor");
 }
 
