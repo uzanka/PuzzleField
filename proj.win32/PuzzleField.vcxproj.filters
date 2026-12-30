@@ -111,6 +111,12 @@
     <ClCompile Include="..\Classes\LampScene.cpp">
       <Filter>src</Filter>
     </ClCompile>
+    <ClCompile Include="..\Classes\MogLogic.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\MogScene.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="main.h">
@@ -207,6 +213,12 @@
       <Filter>src</Filter>
     </ClInclude>
     <ClInclude Include="..\Classes\LampScene.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\MogLogic.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\MogScene.h">
       <Filter>src</Filter>
     </ClInclude>
   </ItemGroup>

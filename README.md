@@ -51,7 +51,7 @@ PuzzleField は、Windows (デスクトップアプリケーション) で動作
 
 ## ビルド
 ビルドに必要な環境は以下の通りです。
-- Visual Studio 2017
+- Visual Studio 2026
 - [cocos2d-x ver3.17 for windows](http://www.cocos2d-x.org/") をダウンロードしインストールします。
 - フォント ["emoir-kaku.ttf"](http://modi.jpn.org/font_memoir.php)
 - フォント ["SoukouMincho.ttf"](https://flopdesign.com/blog/font/5228/)

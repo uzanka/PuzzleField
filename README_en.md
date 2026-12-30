@@ -48,7 +48,7 @@ Valid values are 1 to 4. Choose a value that fits on your screen.
 
 ## Build
 The following environment is necessary to build.
-- Visual Studio 2017
+- Visual Studio 2026
 - cocos2d-x ver3.17 for windows is download at "http://www.cocos2d-x.org/", and install.
 - Font "emoir-kaku.ttf" is "http://modi.jpn.org/font_memoir.php".
   Font "SoukouMincho.ttf" is "https://flopdesign.com/blog/font/5228/".
