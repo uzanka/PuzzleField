@@ -108,7 +108,9 @@
     <ClCompile Include="..\Classes\ScenarioAutoDetector.cpp">
       <Filter>src</Filter>
     </ClCompile>
-    <ClCompile Include="..\Classes\LampScene.cpp" />
+    <ClCompile Include="..\Classes\LampScene.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="main.h">
@@ -204,7 +206,9 @@
     <ClInclude Include="..\Classes\ScenarioAutoDetector.h">
       <Filter>src</Filter>
     </ClInclude>
-    <ClInclude Include="..\Classes\LampScene.h" />
+    <ClInclude Include="..\Classes\LampScene.h">
+      <Filter>src</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="game.rc">
