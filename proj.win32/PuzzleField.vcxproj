@@ -307,6 +307,8 @@ xcopy "$(ProjectDir)..\Resources" "$(OutDir)" /D /E /I /F /Y
     <ClCompile Include="..\Classes\LampScene.cpp"/>
     <ClCompile Include="..\Classes\MogLogic.cpp"/>
     <ClCompile Include="..\Classes\MogScene.cpp"/>
+    <ClCompile Include="..\Classes\MahjongLogic.cpp"/>
+    <ClCompile Include="..\Classes\MahjongScene.cpp"/>
     <ClCompile Include="..\Classes\SpriteMapper.cpp"/>
     <ClCompile Include="..\Classes\StringUtil.cpp"/>
     <ClCompile Include="..\Classes\StyleMapReaderFactory.cpp"/>
@@ -341,6 +343,8 @@ xcopy "$(ProjectDir)..\Resources" "$(OutDir)" /D /E /I /F /Y
     <ClInclude Include="..\Classes\LampScene.h"/>
     <ClInclude Include="..\Classes\MogLogic.h"/>
     <ClInclude Include="..\Classes\MogScene.h"/>
+    <ClInclude Include="..\Classes\MahjongLogic.h"/>
+    <ClInclude Include="..\Classes\MahjongScene.h"/>
     <ClInclude Include="..\Classes\SpriteMapper.h"/>
     <ClInclude Include="..\Classes\StringUtil.h"/>
     <ClInclude Include="..\Classes\StyleMapReaderFactory.h"/>

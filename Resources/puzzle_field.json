@@ -7,6 +7,11 @@
   "zoom": 1,
   "scenarios": [
     {
+      "class": "Mahjong",
+      "title": "Mahjong Solitaire (Shanghai)",
+      "filename": "Mahjong/mahjong.map"
+    },
+    {
       "class": "Mog",
       "title": "Mog - Blue Crystal",
       "filename": "Mog/mog.map"
